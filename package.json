@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "chromedriver": "^139.0.3",
+    "selenium-webdriver": "^4.35.0"
+  },
+  "devDependencies": {
+    "chai": "^6.0.1"
+  }
+}
