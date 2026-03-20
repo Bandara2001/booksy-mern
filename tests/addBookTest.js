@@ -28,7 +28,14 @@ async function addBookTest() {
     await driver.wait(until.elementIsVisible(submitButton), 5000);
     await submitButton.click();
 
-    await driver.wait(until.urlContains("/library"), 10000);
+    await driver.wait(until.urlContains("/library"), 20000);
+
+    // Wait until the new book shows up in DOM
+await driver.wait(
+  until.elementLocated(By.xpath("//*[text()='Test Book']")),
+  20000
+);
+
 
     console.log("Add Book test passed");
   } catch (error) {

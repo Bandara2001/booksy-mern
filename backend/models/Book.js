@@ -9,4 +9,4 @@ const bookSchema = new mongoose.Schema({
   coverImage: String,
 });
 
-module.exports = mongoose.model("Book", bookSchema); //creates a model named Book.
+module.exports = mongoose.model("Book", bookSchema);

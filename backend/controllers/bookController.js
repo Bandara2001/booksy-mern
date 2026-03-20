@@ -75,4 +75,24 @@ exports.deleteBook = async (req, res) => {
   } catch (err) {
     res.status(500).json({ error: err.message });
   }
+
+  // Add book
+const addBook = async (req, res) => {
+  try {
+    const book = await Book.create(req.body);
+    res.status(201).json(book);
+  } catch (err) {
+    res.status(500).json({ message: err.message });
+  }
+};
+
+// Get all books
+const getBooks = async (req, res) => {
+  try {
+    const books = await Book.find({});
+    res.json(books);
+  } catch (err) {
+    res.status(500).json({ message: err.message });
+  }
+};
 };
